@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITEFILME - API TMDB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-film"></i> SITE<span>FILME</span>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Buscar filmes ou séries...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Descubra e acompanhe suas produções favoritas</h1>
+        </div>
+    </section>
+
+    <!-- Filtro por categoria -->
+    <div class="filter-container">
+        <button class="filter-btn active" data-type="all">Todos</button>
+        <button class="filter-btn" data-type="movie">Filmes</button>
+        <button class="filter-btn" data-type="tv">Séries</button>
+    </div>
+
+    <!-- Estado de Carregamento -->
+    <div id="loading" class="loading-spinner hidden">
+        <i class="fa-solid fa-spinner fa-spin"></i> Carregando títulos...
+    </div>
+
+    <!-- Grid de Filmes -->
+    <main class="movies-container" id="moviesContainer">
+        <!-- Gerado via JavaScript -->
+    </main>
+
+    <footer>
+        <p>&copy; 2026. Desenvolvido para o Exercício Prático de JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
